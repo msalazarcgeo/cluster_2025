@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "cluster_2025"
+  site-url: "https://msalazarcgeo.github.io/cluster_2025"
+  description: "Cluster espaciales"
+  repo-branch: main
+  repo-url: "https://github.com/msalazarcgeo/cluster_2025"
